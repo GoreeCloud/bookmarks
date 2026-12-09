@@ -3,8 +3,8 @@
 | Document control | Value |
 | --- | --- |
 | Status | Planning; no software released |
-| Internal document revision | rev.1 |
-| Last edited | 2026-12-09T01:33:19-06:00 |
+| Internal document revision | rev.2 |
+| Last edited | 2026-12-09T01:41:26-06:00 |
 | External document version | 0.1 |
 | Repository path | docs/ROADMAP.md |
 
@@ -21,3 +21,5 @@ I execute in dependency-aware stages. Security, privacy and MIPS boundaries begi
 | 8 Ecosystem | All six MIPS contracts and verified behavior, CLI/API/MCP, Notify and interoperability | 011 |
 | 9 Release | Performance, security, accessibility, professional visual audit, recovery, packaging and evidence-based release gates | 012 |
 TV/watch clients last only when justified. Each feature remains planned until implementation, testing, packaging and release evidence are recorded separately.
+
+Foundation slice: synthetic local domain implemented and locally tested on development branch; storage, upstream dependency qualification, and hosted checks remain open. See [CORE.md](CORE.md).
