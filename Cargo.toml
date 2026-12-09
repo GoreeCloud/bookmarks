@@ -1,0 +1,3 @@
+[workspace]
+members = ["crates/bookmarks-core"]
+resolver = "2"

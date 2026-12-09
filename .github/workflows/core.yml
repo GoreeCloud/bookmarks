@@ -1,0 +1,19 @@
+name: Core verification
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  core:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - run: rustup toolchain install 1.99.1 --profile minimal --component rustfmt --component clippy
+      - run: cargo +1.99.1 fmt --all -- --check
+      - run: cargo +1.99.1 test --workspace --locked
+      - run: cargo +1.99.1 clippy --workspace --all-targets --locked -- -D warnings
